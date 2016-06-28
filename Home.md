@@ -1,6 +1,7 @@
 Welcome to the generator-assets-automation wiki!
 
 To install and run g-a-a, perform the following steps:
+
 1. Clone this repo to local HD
 1. navigate via terminal to repro location on HD and run `npm install`
 1. Copy the entire repo into the following directory:
