@@ -2,6 +2,7 @@
 
 All tests assume non-artboard and png export unless specified.
 
+* **3D-layer:** test for export of 3D layer within an Artboard with a custom color background
 * **16bit-dither:** tests export to png with dither on
 * **16bit-no-dither:** tests export to png with dither off (default)
 * **100-layers:** performance test, exporting 100 png layers (shapes & text)
@@ -13,6 +14,7 @@ All tests assume non-artboard and png export unless specified.
 * **ancestor-mask:** tests that a mask applied to a group does not effect the export of layers within
 * **ancestor-mask-embedded:** .json included ”include-ancestor-masks": true, same as previous test but mask is applied to child
 * **artboards:** exports 3 artboards to png at 50% w/transparency, jpg and png at 200% with artboard background color 
+* **artboards-2:** tests export of different artboard backgrounds, shape layers that are outside artboards, png/jpg/gif/svg formats, visible and non-visible adjustment layers, and nested group/layer 
 * **assets-issue-244:** test verifies there is no error when an empty folder group is included in an export
 * **clipping:** test verifies that exported layers that extend off-canvas get appropriately clipped by doc bounds
 * **color-space-conversion-default:** (off) test verified exported file is untagged sRGB 
